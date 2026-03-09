@@ -1,0 +1,71 @@
+/* variables color */
+:root{
+    --negro-cine:#141414;
+    --rojo-netflix:#E50914;
+    --gris-texto:#a9a9a9;
+
+
+}
+/* limpiar margen por defecto */
+*{
+    margin: 0;/* margen interior*/
+    padding: 0;/* margen dentro de hacia afuera*/
+    box-sizing: border-box;
+
+}
+body{
+    background-color:var(--gris-texto);
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    padding: 40px;
+}
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 5%;
+
+}
+nav ul{
+    display: flex;
+    list-style: none;
+    gap: 30px;
+
+}
+nav a{
+    color: firebrick;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 0.9rem;
+}
+nav a:hover{
+    color:var(--rojo-netflix);
+}
+h1{
+    text-align: center;
+    margin: 40px;
+    letter-spacing: 5px;
+    text-transform: uppercase;
+}
+main{
+    display: flex;
+    gap: 30px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+section{
+    flex: 3;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+article{
+    background-color: dimgrey;
+    padding: 25px;
+    border-radius: 5px;
+    transition: transform 0.3 ease;
+}
+article:hover{
+    transform: scale(1.02);
+    box-shadow: 0 10px 20px rgba(211, 32, 32, 0.5);
+}
